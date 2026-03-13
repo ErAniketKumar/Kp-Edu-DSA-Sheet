@@ -1,0 +1,4523 @@
+
+RB Sheet for DSA Mastery
+Track your journey to cracking the coding interview.
+
+
+Pattern-Wise
+
+Last Minute 100
+Keep pushing, Aniket!
+You're building mastery one problem at a time. Keep the momentum going!
+
+Total Solved
+0
+/ 375
+0%
+Easy
+0
+/ 74
+Medium
+0
+/ 245
+Hard
+0
+/ 56
+Streak
+0
+Search problems...
+⌘K
+
+Difficulty
+
+Topic
+
+Company
+Pattern Wise Sheet
+Master data structures and algorithms topic by topic
+
+Array
+Fundamental collection of elements stored at contiguous memory locations.
+
+
+Two-Pointer
+Use two indices that move towards or away from each other to reduce redundant comparisons.
+
+0/6
+
+Two Sum II
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+3Sum
+Facebook
+Facebook
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Sort Colors
+Microsoft
+Microsoft
+Flipkart
+Flipkart
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Move Zeroes
+Amazon
+Amazon
+Google
+Google
+Swiggy
+Swiggy
+Easy
+GeeksForGeeks
+
+
+
+Container With Most Water
+Amazon
+Amazon
+Apple
+Apple
+DE Shaw
+DE Shaw
+Medium
+GeeksForGeeks
+
+
+
+Trapping Rain Water
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Sliding Window
+Maintain a window of fixed size or expand/shrink it to satisfy a condition.
+
+0/8
+
+Maximum Sum Subarray of Size K
+Amazon
+Amazon
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Max Consecutive ones
+Amazon
+Amazon
+Google
+Google
+Paytm
+Paytm
+Easy
+GeeksForGeeks
+
+
+
+Max Consecutive ones III
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Subarray Product Less Than K
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Sliding Window Maximum
+Amazon
+Amazon
+Google
+Google
+DE Shaw
+DE Shaw
+Hard
+GeeksForGeeks
+
+
+
+Subarray with k distinct integers
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Hard
+GeeksForGeeks
+
+
+
+Fruits Into Baskets
+Amazon
+Amazon
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Minimum Size Subarray Sum
+Amazon
+Amazon
+Morgan Stanley
+Morgan Stanley
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Prefix Sum
+Precompute cumulative sums so any subarray or range sum can be answered in O(1).
+
+0/6
+
+Subarray Sum Equals K
+Facebook
+Facebook
+Amazon
+Amazon
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Matrix Block Sum (Running Sum of 2D Array)
+Amazon
+Amazon
+Google
+Google
+Flipkart
+Flipkart
+Medium
+GeeksForGeeks
+
+
+
+Product of Array Except Self
+Amazon
+Amazon
+Facebook
+Facebook
+Flipkart
+Flipkart
+Medium
+GeeksForGeeks
+
+
+
+Continuous Subarray Sum
+Facebook
+Facebook
+DE Shaw
+DE Shaw
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Subarray Sum Divisible by K
+Goldman Sachs
+Goldman Sachs
+Microsoft
+Microsoft
+PayPal
+PayPal
+Medium
+GeeksForGeeks
+
+
+
+Find Pivot Index
+Amazon
+Amazon
+Paytm
+Paytm
+Morgan Stanley
+Morgan Stanley
+Easy
+GeeksForGeeks
+
+
+
+Kadane’s Algorithm
+Track the best subarray sum ending at each index and update the global maximum.
+
+0/5
+Strings
+Sequence of characters and common string manipulation patterns.
+
+
+Two-Pointer (Palindrome)
+Compare characters from both ends and move inward until the condition fails.
+
+0/5
+
+Reverse a String
+Amazon
+Amazon
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Valid Palindrome
+Amazon
+Amazon
+Goldman Sachs
+Goldman Sachs
+PayPal
+PayPal
+Easy
+GeeksForGeeks
+
+
+
+Valid Palindrome II
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Longest Palindromic Substring
+Google
+Google
+Sumo Logic
+Sumo Logic
+DE Shaw
+DE Shaw
+Medium
+GeeksForGeeks
+
+
+
+Palindromic Substrings
+Amazon
+Amazon
+Adobe
+Adobe
+Flipkart
+Flipkart
+Medium
+GeeksForGeeks
+
+
+
+Sliding Window (String)
+Maintain a moving window and adjust its size to satisfy character constraints.
+
+0/7
+Binary Search
+Efficient search algorithm that divides the search interval in half.
+
+
+Classic Binary Search
+Divide-and-conquer → narrow search space in sorted array.
+
+0/6
+
+Binary Search
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Sqrt(x)
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Search Insert Position
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Search in Rotated Sorted Array
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Find Minimum in Rotated Sorted Array
+Microsoft
+Microsoft
+Apple
+Apple
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Find Peak Element
+Amazon
+Amazon
+Google
+Google
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Lower / Upper Bound
+Find first/last occurrence or smallest/largest index satisfying a condition.
+
+0/6
+
+Binary Search on Answers
+Treat answer space as sorted → binary search to find minimum/maximum feasible value.
+
+0/9
+
+Split Array Largest Sum
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Hard
+GeeksForGeeks
+
+
+
+Koko Eating Bananas
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Capacity To Ship Packages Within D Days
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Min Speed to Arrive on Time
+Microsoft
+Microsoft
+Apple
+Apple
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Median of a Sorted Matrix
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Paytm
+Paytm
+Hard
+GeeksForGeeks
+
+
+
+Aggressive cows
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Amazon
+Amazon
+Medium
+GeeksForGeeks
+
+
+
+Min number of days to make m bouquets
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Paytm
+Paytm
+Medium
+GeeksForGeeks
+
+
+
+Magnetic Force Between Two Balls
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Paytm
+Paytm
+Medium
+GeeksForGeeks
+
+
+
+Allocate Minimum Number of Pages
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Paytm
+Paytm
+Medium
+GeeksForGeeks
+
+
+
+Search in 2D Matrix
+Apply binary search row-wise / column-wise or flattened array.
+
+0/5
+
+Search a 2D Matrix
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Search a 2D Matrix II
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Kth Smallest Element in Sorted Matrix
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Number of Elements Less Than or Equal to X in Sorted Matrix
+Microsoft
+Microsoft
+Apple
+Apple
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Matrix Median
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+Stack
+LIFO (Last In First Out) data structure patterns.
+
+
+Monotonic Stack
+Maintain a monotonic increasing/decreasing stack to find next/prev greater/smaller, histogram ranges, or collisions.
+
+0/7
+
+Next Greater Element I
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Next Greater Element II
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+
+
+
+Daily Temperatures
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+
+
+
+Online Stock Span
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Largest Rectangle in Histogram
+Google
+Google
+PayPal
+PayPal
+DE Shaw
+DE Shaw
+Hard
+GeeksForGeeks
+
+
+
+Maximal Rectangle
+Amazon
+Amazon
+Goldman Sachs
+Goldman Sachs
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Asteroid Collision
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Expression Evaluation
+Use two stacks or postfix evaluation to handle numbers and operators efficiently.
+
+0/10
+
+Basic Calculator I
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Hard
+GeeksForGeeks
+
+
+
+Basic Calculator II
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Evaluate Reverse Polish Notation
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Decode String
+Google
+Google
+PayPal
+PayPal
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+infix to prefix
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+infix to postfix
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+postfix to prefix
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+postfix to infix
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+prefix to infix
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+prefix to postfix
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Stack Simulation / Undo Operation
+Simulate operations using a stack → pop on undo, remove adjacent duplicates, collapse characters.
+
+0/4
+
+Backspace String Compare
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Remove All Adjacent Duplicates
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Easy
+GeeksForGeeks
+
+
+
+Make the String Great
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Minimum String Length After Removing Substrings
+Google
+Google
+PayPal
+PayPal
+Zomato
+Zomato
+Medium
+
+
+
+Parenthesis & Scoring
+Push opening symbols and validate closing ones; sometimes track count or score.
+
+0/4
+
+Valid Parentheses
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Minimum Add to Make Parentheses Valid
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Longest Valid Parentheses
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Hard
+GeeksForGeeks
+
+
+
+Score of Parentheses
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Stack-Based Design
+Use two stacks to implement another data structure or maintain extra info.
+
+0/5
+
+Min Stack
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Max Stack
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Implement Queue using Stacks
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Implement Stack using Queues
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Easy
+GeeksForGeeks
+
+
+
+Design Stack with Increment Operation
+Microsoft
+Microsoft
+Morgan Stanley
+Morgan Stanley
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Recursive Stack
+Handle top/head element recursively → recurse on remaining stack/list → combine/insert results.
+
+0/3
+Linked List
+Linear data structure where elements are not stored at contiguous memory locations.
+
+
+Basic Operations
+Directly manipulate pointers to insert, delete, traverse, and get length.
+
+0/5
+
+Search in Linked List
+Facebook
+Facebook
+DE Shaw
+DE Shaw
+Zomato
+Zomato
+Easy
+GeeksForGeeks
+
+
+
+Insert at Head / Tail / Nth Position
+Amazon
+Amazon
+Paytm
+Paytm
+PayPal
+PayPal
+Easy
+GeeksForGeeks
+
+
+
+Delete Head / Tail / Nth Node
+Google
+Google
+Adobe
+Adobe
+Morgan Stanley
+Morgan Stanley
+Easy
+GeeksForGeeks
+
+
+
+Design Linked List
+Amazon
+Amazon
+Facebook
+Facebook
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Odd–Even Linked List
+Google
+Google
+PayPal
+PayPal
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Fast and Slow Pointers
+Use two pointers at different speeds to detect cycles, middle node, or duplicates.
+
+0/4
+
+Middle of the Linked List
+DE Shaw
+DE Shaw
+Flipkart
+Flipkart
+Paytm
+Paytm
+Easy
+GeeksForGeeks
+
+
+
+Linked List Cycle
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Linked List Cycle II
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Remove Nth Node From End
+Google
+Google
+PayPal
+PayPal
+Swiggy
+Swiggy
+Medium
+GeeksForGeeks
+
+
+
+Reversal Pattern
+Reverse entire list, partial list, or groups to reorder nodes.
+
+0/6
+
+Reverse a Linked List
+Amazon
+Amazon
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Reverse Linked List II (between m & n)
+DE Shaw
+DE Shaw
+Flipkart
+Flipkart
+Paytm
+Paytm
+Medium
+GeeksForGeeks
+
+
+
+Palindrome Linked List
+Amazon
+Amazon
+PhonePe
+PhonePe
+Adobe
+Adobe
+Easy
+GeeksForGeeks
+
+
+
+Reverse Nodes in k-Group
+Google
+Google
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Hard
+GeeksForGeeks
+
+
+
+Swap Nodes in Pairs
+Amazon
+Amazon
+PhonePe
+PhonePe
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Rotate List
+Amazon
+Amazon
+Microsoft
+Microsoft
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Merge / Sort
+Merge sorted lists, sort list using merge sort, or reorder using middle + reverse + merge.
+
+0/5
+
+Merge Two Sorted Lists
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Merge K Sorted Lists
+Microsoft
+Microsoft
+Facebook
+Facebook
+DE Shaw
+DE Shaw
+Hard
+GeeksForGeeks
+
+
+
+Sort List
+Flipkart
+Flipkart
+Paytm
+Paytm
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Reorder List
+Amazon
+Amazon
+PayPal
+PayPal
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Remove Duplicates from Sorted List
+Google
+Google
+PhonePe
+PhonePe
+Sumo Logic
+Sumo Logic
+Easy
+GeeksForGeeks
+
+
+
+Linked List + Stack
+Use a stack to handle backward traversal, carry logic, or next greater node.
+
+0/4
+
+Add Two Numbers
+Amazon
+Amazon
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Add Two Numbers II
+Google
+Google
+Facebook
+Facebook
+DE Shaw
+DE Shaw
+Medium
+GeeksForGeeks
+
+
+
+Next Greater Node in Linked List
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+
+
+
+Remove Nodes From Linked List
+Amazon
+Amazon
+Adobe
+Adobe
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+Double Linked List
+Linked List with navigation in both forward and backward directions.
+
+
+Basic DLL Operations
+Maintain prev and next pointers carefully for insert, delete, traversal; use DLL + HashMap for O(1) cache operations.
+
+0/6
+
+Implement Doubly Linked List
+Amazon
+Amazon
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Insert a node in a doubly Linkedlist
+Amazon
+Amazon
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Delete a node from a doubly Linkedlist
+Amazon
+Amazon
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Reverse Doubly Linked List
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+LRU Cache
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+LFU Cache
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Merge / Sort / Reorder
+Use DLL properties (prev/next) to efficiently merge, sort, reorder, flatten, or perform pointer-based checks.
+
+0/3
+
+Merge Two Sorted DLLs
+Google
+Google
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Flatten Multilevel DLL
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+
+
+
+Convert DLL to Binary Tree
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+HashMap
+Key-value pair data structure for O(1) average time complexity lookups.
+
+
+Frequency Map / Counting
+Count elements to find majority, top-k frequent, or sort by frequency.
+
+0/4
+
+Majority Element
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Top K Frequent Elements
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Sort Characters By Frequency
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Task Scheduler (frequency-based greedy)
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Prefix-Sum with Map
+Track cumulative sums; map stores first occurrence → solve subarray sum problems.
+
+0/4
+
+Subarray Sum Equals K
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Continuous Subarray Sum
+Google
+Google
+Zomato
+Zomato
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Subarray Sums Divisible by K
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Count Subarrays with Sum K
+Amazon
+Amazon
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Sliding Window + HashMap
+Maintain counts in a moving window → expand/shrink → track longest/shortest satisfying condition.
+
+0/5
+
+Longest Substring Without Repeating Characters
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Find All Anagrams in a String
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Minimum Window Substring
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Fruit Into Baskets
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Longest Substring with At Most K Distinct Characters
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+Heap
+Priority Queue data structure for efficient retrieval of highest/lowest priority elements.
+
+
+Top-K Elements
+Use min-heap for top-k largest, max-heap for top-k smallest → maintain heap of size k.
+
+0/6
+
+K Frequent Words
+Google
+Google
+PayPal
+PayPal
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Sort characters by frequency
+Google
+Google
+PayPal
+PayPal
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Kth Largest Element in an Array
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Top K Frequent Elements
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Find Median from Data Stream
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Hard
+GeeksForGeeks
+
+
+
+Minimum Cost to Connect Ropes
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Merge K Sorted
+Use min-heap to merge multiple sorted arrays/lists efficiently.
+
+0/3
+
+Merge K Sorted Lists
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Hard
+GeeksForGeeks
+
+
+
+Find K Pairs with Smallest Sums
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Smallest Range Covering Elements from K Lists
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Heap with Sliding Window
+Maintain a heap of elements in the window → pop outdated elements → track maximum.
+
+0/3
+
+Sliding Window Maximum
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Hard
+GeeksForGeeks
+
+
+
+Task Scheduler
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Sliding Window Median
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Implementation of Heap
+Design heap.
+
+0/3
+
+Implement priority queue
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Implement min heap
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Implement max heap
+M
+Myntra
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Huffman pattern
+Repeatedly combine the two smallest elements to minimize the total cost..
+
+0/5
+
+Minimum Cost to Connect Sticks
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+
+
+
+Minimum Cost of Ropes
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Merge Files with Minimum Cost
+M
+Myntra
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Combine Cards / Numbers with Minimum Cost
+M
+Myntra
+Apple
+Apple
+Zomato
+Zomato
+Medium
+
+
+
+Reorganize String
+M
+Myntra
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+Recursion
+Solving problems by breaking them down into smaller, self-similar subproblems.
+
+
+Linear Recursion
+Solve problem by reducing to size n-1 → combine results linearly.
+
+0/4
+
+Factorial of a Number
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Fibonacci Number
+Amazon
+Amazon
+Adobe
+Adobe
+Easy
+GeeksForGeeks
+
+
+
+Reverse String
+Google
+Google
+Apple
+Apple
+Easy
+GeeksForGeeks
+
+
+
+Power of X
+Facebook
+Facebook
+LinkedIn
+LinkedIn
+Medium
+GeeksForGeeks
+
+
+
+Divide & Conquer
+Break problem into independent subproblems → solve recursively → combine results.
+
+0/4
+
+Binary Search
+Amazon
+Amazon
+Google
+Google
+Easy
+GeeksForGeeks
+
+
+
+Merge Sort
+Microsoft
+Microsoft
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Maximum Subarray
+Amazon
+Amazon
+Apple
+Apple
+Medium
+GeeksForGeeks
+
+
+
+Search in Rotated Sorted Array
+Facebook
+Facebook
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Recursive String Processing
+Recursively process substrings or characters → combine results.
+
+0/4
+
+Reverse String
+Amazon
+Amazon
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Palindrome Check
+Google
+Google
+Easy
+GeeksForGeeks
+
+
+
+Decode String
+Google
+Google
+C
+Cisco
+Medium
+GeeksForGeeks
+
+
+
+Different Ways to Add Parentheses
+Amazon
+Amazon
+K
+Kart
+Medium
+GeeksForGeeks
+
+
+
+Recursive Stack / Linked List
+Handle top/head element recursively → recurse on remaining stack/list → combine/insert results.
+
+0/3
+Tree
+Hierarchical data structure with a root value and subtrees of children.
+
+
+DFS Traversals
+Standard DFS → used for max depth, path sums, subtree calculations.
+
+0/15
+
+Inorder Traversal
+Amazon
+Amazon
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Preorder Traversal
+Flipkart
+Flipkart
+Paytm
+Paytm
+Zomato
+Zomato
+Easy
+GeeksForGeeks
+
+
+
+Postorder Traversal
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Same Tree Check (DFS variant)
+Amazon
+Amazon
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Diameter of Binary Tree
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+Maximum Depth of Binary Tree
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Path Sum
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Binary Tree Maximum Path Sum
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Hard
+GeeksForGeeks
+
+
+
+Check if Nodes are Cousins
+Amazon
+Amazon
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Minimum Height of a Binary Tree
+Microsoft
+Microsoft
+Flipkart
+Flipkart
+Easy
+GeeksForGeeks
+
+
+
+Print All Nodes at Distance K
+Amazon
+Amazon
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Boundary Traversal of a Binary Tree
+Microsoft
+Microsoft
+Amazon
+Amazon
+Medium
+GeeksForGeeks
+
+
+
+Vertical Order Traversal
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Top View of a Binary Tree
+Microsoft
+Microsoft
+Amazon
+Amazon
+Medium
+GeeksForGeeks
+
+
+
+Binary Tree Cameras
+Google
+Google
+Facebook
+Facebook
+Hard
+
+
+
+BFS / Level-Order
+Use queue → traverse level by level → calculate sums, averages, or side views.
+
+0/5
+
+Binary Tree Level Order Traversal
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Binary Tree Zigzag Level Order Traversal
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Binary Tree Right Side View
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Minimum Depth of Binary Tree
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Easy
+GeeksForGeeks
+
+
+
+Average of Levels in Binary Tree
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Easy
+
+
+
+Lowest Common Ancestor
+DFS recursion or parent-pointer mapping → find common ancestor efficiently.
+
+0/3
+
+Lowest Common Ancestor of Binary Tree
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Find Distance Between Nodes
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Distance Between Two Nodes in a Tree
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Serialization / Construction
+Preorder / level-order encode-decode → reconstruct tree or flatten.
+
+0/5
+
+Serialize and Deserialize Binary Tree
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Hard
+GeeksForGeeks
+
+
+
+Flatten Binary Tree to Linked List
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Populating Next Right Pointers
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Invert Binary Tree
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Easy
+GeeksForGeeks
+
+
+
+Construct Binary Tree from Preorder & Inorder
+Amazon
+Amazon
+Microsoft
+Microsoft
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+Binary Search Tree
+Tree data structure where left child < root < right child.
+
+
+BST Operations
+Leverage BST property (left < root < right) for search, insertion, deletion, and range queries.
+
+0/8
+
+Convert Sorted Array to BST
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Easy
+GeeksForGeeks
+
+
+
+Search in a BST
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Insert into a BST
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Validate Binary Search Tree
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Delete Node in a BST
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Recover BST
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Merge 2 BST
+Microsoft
+Microsoft
+Facebook
+Facebook
+Amazon
+Amazon
+Medium
+GeeksForGeeks
+
+
+
+Maximum sum BST in binary Tree
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+
+
+
+LCA & Range Queries
+Use BST property → traverse from root to find split point → LCA.
+
+0/4
+
+Lowest Common Ancestor of BST
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Distance Between Two Nodes in BST
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Closest Binary Search Tree Value
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Closest Leaf in BST
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+Graph
+Non-linear data structure consisting of nodes and edges.
+
+
+BFS (Unweighted Path)
+Standard BFS → track distance/levels → queue-based traversal → multi-source if needed.
+
+0/6
+
+01 Matrix
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Word Ladder
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Hard
+GeeksForGeeks
+
+
+
+Clone Graph
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Rotting Oranges
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Shortest Path in Binary Matrix
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Walls and Gates
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+DFS (Connectivity)
+DFS recursion or stack → track visited → identify connected components or detect cycles.
+
+0/12
+
+Number of Islands
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+All paths from source to target
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Flood Fill
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+Find Eventual Safe States
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Count Components in Graph
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Surrounded Regions
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Is Graph Bipartite
+Amazon
+Amazon
+Google
+Google
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Directed Cycle Detection
+Amazon
+Amazon
+Microsoft
+Microsoft
+Paytm
+Paytm
+Medium
+GeeksForGeeks
+
+
+
+Undirected Cycle Detection
+Google
+Google
+Flipkart
+Flipkart
+O
+Ola
+Medium
+GeeksForGeeks
+
+
+
+Longest Cycle in a Graph
+Amazon
+Amazon
+Microsoft
+Microsoft
+Hard
+GeeksForGeeks
+
+
+
+Articulation Points
+Amazon
+Amazon
+Google
+Google
+Hard
+GeeksForGeeks
+
+
+
+Bridges in Graph / Critical Connections
+Amazon
+Amazon
+Facebook
+Facebook
+Google
+Google
+Hard
+GeeksForGeeks
+
+
+
+Topological Sort
+DFS postorder or BFS (Kahn’s algorithm) → order nodes respecting dependencies.
+
+0/7
+
+Task Scheduling with Dependencies
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Course Schedule
+Amazon
+Amazon
+Google
+Google
+Facebook
+Facebook
+Medium
+GeeksForGeeks
+
+
+
+Course Schedule II
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Find Eventual Safe States
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Alien Dictionary
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Hard
+GeeksForGeeks
+
+
+
+Cycle Detection in Directed Graph
+Amazon
+Amazon
+Microsoft
+Microsoft
+Paytm
+Paytm
+Medium
+GeeksForGeeks
+
+
+
+Reconstruct Itinerary
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+MST / Union-Find
+Use Kruskal’s / Prim’s algorithm or Union-Find → find MST, minimum cost connections, or detect cycles.
+
+0/7
+
+Minimum spanning Tree
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Kruskal’s algorithm
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Lexicographically Smallest Equivalent String
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Number of Connected Components in Graph
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Redundant Connection
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Connecting Cities With Minimum Cost
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Accounts Merge
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Dijkstra (Weighted)
+Use priority queue → relax edges → track shortest distances.
+
+0/7
+
+Dijkstra Implementation
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Shortest Path in Weighted Graph
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Minimum Cost Path in Grid
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Network Delay Time
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Cheapest Flights Within K Stops
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Swim in Rising Water
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+
+
+
+Path With Minimum Effort
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Bellman-Ford
+Relax all edges V-1 times → detect negative cycles.
+
+0/3
+
+Negative Weight Cycle Detection
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Cheapest Flights Within K Stops (Bellman-Ford variant)
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Find the City With the Smallest Number of Neighbors at a Threshold Distance
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+
+
+
+Floyd-Warshall
+DP over adjacency matrix → shortest paths between all pairs of nodes.
+
+0/3
+
+Transitive Closure
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+All-Pairs Shortest Path
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Detect Negative Cycle Using Floyd-Warshall
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+Backtracking
+Algorithmic technique for solving problems recursively by trying to build a solution incrementally.
+
+
+Choice-Based Backtracking
+It is commonly used in problems that ask to generate all possible combinations, subsets, or permutations.
+
+0/10
+
+Subsets
+Google
+Google
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Subsets II
+Amazon
+Amazon
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Combination Sum
+Google
+Google
+Amazon
+Amazon
+Facebook
+Facebook
+Medium
+GeeksForGeeks
+
+
+
+Combination Sum II
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Permutations
+Google
+Google
+U
+Uber
+Medium
+GeeksForGeeks
+
+
+
+Permutations II
+Amazon
+Amazon
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Next Permutation
+Google
+Google
+Facebook
+Facebook
+Medium
+GeeksForGeeks
+
+
+
+Generate Parentheses
+Google
+Google
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Palindrome Partitioning
+Google
+Google
+Apple
+Apple
+Medium
+GeeksForGeeks
+
+
+
+Restore IP Addresses
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Constraint-Based Backtracking
+At each step, choose whether to include an element → explore all subsets/choices recursively.
+
+0/5
+
+N-Queens
+Google
+Google
+Amazon
+Amazon
+Microsoft
+Microsoft
+Hard
+GeeksForGeeks
+
+
+
+N-Queens II
+Google
+Google
+Amazon
+Amazon
+Hard
+
+
+
+Graph Coloring (M-Coloring Problem)
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Knight’s Tour
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Partition to K Equal Sum Subsets
+LinkedIn
+LinkedIn
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Grid / Path Backtracking
+Move in grid recursively → explore all valid paths → backtrack after each move.
+
+0/5
+
+Rat in a Maze
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Sudoku Solver
+U
+Uber
+Google
+Google
+Hard
+GeeksForGeeks
+
+
+
+Word Search II
+Microsoft
+Microsoft
+Amazon
+Amazon
+Hard
+GeeksForGeeks
+
+
+
+Unique Paths III
+Google
+Google
+Apple
+Apple
+Hard
+
+
+
+Path with Maximum Gold
+Amazon
+Amazon
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Decision Tree / Sequence Generation
+Generate sequences or strings recursively by making a choice at each step.
+
+0/4
+
+Letter Combinations of a Phone Number
+Google
+Google
+Amazon
+Amazon
+Medium
+GeeksForGeeks
+
+
+
+Expression Add Operators
+Google
+Google
+Facebook
+Facebook
+Hard
+GeeksForGeeks
+
+
+
+All possible Full binary Trees
+Google
+Google
+Facebook
+Facebook
+Amazon
+Amazon
+Medium
+GeeksForGeeks
+
+
+
+Word Break 2
+Google
+Google
+Facebook
+Facebook
+Amazon
+Amazon
+Hard
+GeeksForGeeks
+
+
+Greedy
+Algorithm paradigm that follows the problem solving heuristic of making the locally optimal choice.
+
+
+Intervals & Reach
+Sort intervals or extend reach as far as possible from current position → maximize tasks done / minimize steps.
+
+0/10
+
+Merge Intervals
+Amazon
+Amazon
+PhonePe
+PhonePe
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Insert Interval
+Amazon
+Amazon
+Adobe
+Adobe
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Non-overlapping Intervals
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Meeting Rooms II
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Minimum Number of Arrows to Burst Balloons
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Activity Selection Problem
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Easy
+GeeksForGeeks
+
+
+
+Jump Game
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Jump Game II
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Minimum Number of Taps to Open to Water Garden
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Car Pooling / Capacity to Transport
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+
+
+
+Sorting / Local Choice
+Sort array or select elements → make locally optimal choice → achieve global optimum.
+
+0/8
+
+Largest Number
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Fractional Knapsack
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Partition Labels
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Minimum Cost to Connect Sticks
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Candy Distribution
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Task Scheduler (frequency-based greedy)
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Minimum Platforms / Resource Allocation
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Maximum Units on a Truck
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Easy
+
+
+Dynamic Programming
+Optimization method involving breaking down problems into simpler subproblems and storing their solutions.
+
+
+1D / Linear DP
+Track optimal solution using a 1D array → sequences, sums, or counts.
+
+0/5
+
+Climbing Stairs
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Easy
+GeeksForGeeks
+
+
+
+House Robber
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Maximum Subarray
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Maximum Product Subarray
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Decode Ways
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+2D / Grid DP
+Use 2D array → track states for row/column → movement or path constraints.
+
+0/8
+
+Unique Paths
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Unique Paths 2
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Minimum Path Sum
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Dungeon Game
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Hard
+GeeksForGeeks
+
+
+
+Cherry Pickup
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Maximum Path Sum in Grid
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Minimum Falling Path Sum
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Running Sum 2D Array
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Easy
+GeeksForGeeks
+
+
+
+DP on Strings
+Use 2D DP → index i,j represent substrings/subsequences → solve LCS, palindrome, or edit distance.
+
+0/10
+
+Longest Common Subsequence
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Longest Palindromic Subsequence
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Minimum Insertions to Make String Palindrome
+Amazon
+Amazon
+Microsoft
+Microsoft
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Minimum Number of Insertions and Deletions
+Amazon
+Amazon
+Adobe
+Adobe
+Flipkart
+Flipkart
+Medium
+GeeksForGeeks
+
+
+
+Edit Distance
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Regular Expression Matching
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Distinct Subsequences
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Palindrome Partitioning II
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Hard
+GeeksForGeeks
+
+
+
+Shortest Common Supersequence
+Google
+Google
+Facebook
+Facebook
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Scramble String
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Hard
+GeeksForGeeks
+
+
+
+DP on Intervals
+Track optimal solutions for subarrays/intervals → matrix chain, merging, or balloon burst patterns.
+
+0/6
+
+Matrix Chain Multiplication (MCM)
+Microsoft
+Microsoft
+Amazon
+Amazon
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Burst Balloons
+Google
+Google
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Hard
+GeeksForGeeks
+
+
+
+Minimum Cost to Merge Stones
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Min cost to cut a stick
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Merge Intervals with Cost
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Evaluate Expression to True (Boolean Parenthesization)
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Hard
+GeeksForGeeks
+
+
+
+DP on Trees / DAGs
+Recursion + memoization → track states along tree paths → post-order traversal.
+
+0/6
+
+Diameter of Binary Tree
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+House Robber III
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Binary Tree Maximum Path Sum
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Hard
+GeeksForGeeks
+
+
+
+Maximum Sum BST in Binary Tree
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Hard
+GeeksForGeeks
+
+
+
+Binary Tree Cameras
+Google
+Google
+Amazon
+Amazon
+Microsoft
+Microsoft
+Hard
+GeeksForGeeks
+
+
+
+Path Sum III
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Knapsack / Subset Sum
+Track states based on weight/value → classic 0-1 / bounded / unbounded variants.
+
+0/8
+
+0-1 Knapsack
+Amazon
+Amazon
+Google
+Google
+Goldman Sachs
+Goldman Sachs
+Medium
+GeeksForGeeks
+
+
+
+Partition Equal Subset Sum
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Partition with given difference
+Microsoft
+Microsoft
+Facebook
+Facebook
+Morgan Stanley
+Morgan Stanley
+Medium
+GeeksForGeeks
+
+
+
+Coin Change
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Coin Change II
+Flipkart
+Flipkart
+Paytm
+Paytm
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+
+Target Sum
+Amazon
+Amazon
+Adobe
+Adobe
+Sumo Logic
+Sumo Logic
+Medium
+GeeksForGeeks
+
+
+
+Subset Sum
+Google
+Google
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Combination Sum IV
+Amazon
+Amazon
+Microsoft
+Microsoft
+PhonePe
+PhonePe
+Medium
+GeeksForGeeks
+
+
+Trie
+Tree-based data structure used for efficiently storing and retrieving keys in a dataset of strings.
+
+
+Basic Trie Operations
+Build Trie → insert words → search full word or prefix efficiently → collect suggestions in lexicographic order.
+
+0/5
+
+Implement Trie (Prefix Tree)
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Add and Search Word
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Longest common prefix
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Longest word in dictionary
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Search Suggestions System
+Amazon
+Amazon
+Microsoft
+Microsoft
+Google
+Google
+Medium
+GeeksForGeeks
+
+
+
+Word Break / Segmentation
+Use Trie for fast lookup → combine with DP or backtracking for word segmentation and concatenation.
+
+0/4
+
+Word Break
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Word Break 2
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Hard
+GeeksForGeeks
+
+
+
+Concatenated Words
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Zomato
+Zomato
+Hard
+GeeksForGeeks
+
+
+
+Replace Words
+Goldman Sachs
+Goldman Sachs
+Apple
+Apple
+Adobe
+Adobe
+Medium
+GeeksForGeeks
+
+
+
+Bitwise Trie / XOR
+Use Trie for binary representation of numbers → efficiently find maximum/minimum XOR or subset XOR.
+
+0/3
+
+Maximum XOR of Two Numbers in Array
+Google
+Google
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Maximum XOR With an Element From Array
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Paytm
+Paytm
+Hard
+GeeksForGeeks
+
+
+
+Bit Manipulation / Subset XOR Problems
+Amazon
+Amazon
+Apple
+Apple
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+Bit Manipulation
+Techniques that perform operations on data at the bit level.
+
+
+Basic Bit Operations
+Use XOR / AND / OR / shift operations → detect single/missing numbers or count bits efficiently.
+
+0/9
+
+Missing Number
+Goldman Sachs
+Goldman Sachs
+Apple
+Apple
+Adobe
+Adobe
+Easy
+GeeksForGeeks
+
+
+
+Number of 1 Bits / Hamming Weight
+Amazon
+Amazon
+Sumo Logic
+Sumo Logic
+Paytm
+Paytm
+Easy
+GeeksForGeeks
+
+
+
+Alternating Bits
+Amazon
+Amazon
+P
+Paypal
+Paytm
+Paytm
+Easy
+GeeksForGeeks
+
+
+
+Check kth bit is set or not
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Power of Two
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Unique Numbers 2
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Single Number
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Easy
+GeeksForGeeks
+
+
+
+Single Number II
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Zomato
+Zomato
+Medium
+
+
+
+Single Number III
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+
+
+
+Subsets / Bitmask
+Iterate through all subsets using bits → solve combinatorial or DP counting problems.
+
+0/3
+
+Subsets
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Subsets II
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Zomato
+Zomato
+Medium
+GeeksForGeeks
+
+
+
+Partition to K Equal Sum Subsets
+Goldman Sachs
+Goldman Sachs
+Adobe
+Adobe
+Apple
+Apple
+Medium
+GeeksForGeeks
+
+
+
+Advanced XOR
+Use XOR properties → maximize/minimize XOR over array/subarray or ranges.
+
+0/4
+
+Maximum XOR of Two Numbers in Array
+Google
+Google
+Amazon
+Amazon
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Maximum XOR With an Element From Array
+Flipkart
+Flipkart
+PhonePe
+PhonePe
+Paytm
+Paytm
+Hard
+GeeksForGeeks
+
+
+
+Subarray XOR Queries / K-th XOR
+Amazon
+Amazon
+Google
+Google
+Microsoft
+Microsoft
+Medium
+GeeksForGeeks
+
+
+
+Sum of Subset XOR Totals
+Facebook
+Facebook
+Apple
+Apple
+Adobe
+Adobe
+Easy
+GeeksForGeeks
+
+
+

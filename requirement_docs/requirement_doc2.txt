@@ -1,0 +1,384 @@
+Pattern Wise Sheet
+Master data structures and algorithms topic by topic
+
+Array
+Fundamental collection of elements stored at contiguous memory locations.
+
+
+Two-Pointer
+Use two indices that move towards or away from each other to reduce redundant comparisons.
+
+0/6
+
+Sliding Window
+Maintain a window of fixed size or expand/shrink it to satisfy a condition.
+
+0/8
+
+Prefix Sum
+Precompute cumulative sums so any subarray or range sum can be answered in O(1).
+
+0/6
+
+Kadane’s Algorithm
+Track the best subarray sum ending at each index and update the global maximum.
+
+0/5
+Strings
+Sequence of characters and common string manipulation patterns.
+
+
+Two-Pointer (Palindrome)
+Compare characters from both ends and move inward until the condition fails.
+
+0/5
+
+Sliding Window (String)
+Maintain a moving window and adjust its size to satisfy character constraints.
+
+0/7
+Binary Search
+Efficient search algorithm that divides the search interval in half.
+
+
+Classic Binary Search
+Divide-and-conquer → narrow search space in sorted array.
+
+0/6
+
+Lower / Upper Bound
+Find first/last occurrence or smallest/largest index satisfying a condition.
+
+0/6
+
+Binary Search on Answers
+Treat answer space as sorted → binary search to find minimum/maximum feasible value.
+
+0/9
+
+Search in 2D Matrix
+Apply binary search row-wise / column-wise or flattened array.
+
+0/5
+Stack
+LIFO (Last In First Out) data structure patterns.
+
+
+Monotonic Stack
+Maintain a monotonic increasing/decreasing stack to find next/prev greater/smaller, histogram ranges, or collisions.
+
+0/7
+
+Expression Evaluation
+Use two stacks or postfix evaluation to handle numbers and operators efficiently.
+
+0/10
+
+Stack Simulation / Undo Operation
+Simulate operations using a stack → pop on undo, remove adjacent duplicates, collapse characters.
+
+0/4
+
+Parenthesis & Scoring
+Push opening symbols and validate closing ones; sometimes track count or score.
+
+0/4
+
+Stack-Based Design
+Use two stacks to implement another data structure or maintain extra info.
+
+0/5
+
+Recursive Stack
+Handle top/head element recursively → recurse on remaining stack/list → combine/insert results.
+
+0/3
+Linked List
+Linear data structure where elements are not stored at contiguous memory locations.
+
+
+Basic Operations
+Directly manipulate pointers to insert, delete, traverse, and get length.
+
+0/5
+
+Fast and Slow Pointers
+Use two pointers at different speeds to detect cycles, middle node, or duplicates.
+
+0/4
+
+Reversal Pattern
+Reverse entire list, partial list, or groups to reorder nodes.
+
+0/6
+
+Merge / Sort
+Merge sorted lists, sort list using merge sort, or reorder using middle + reverse + merge.
+
+0/5
+
+Linked List + Stack
+Use a stack to handle backward traversal, carry logic, or next greater node.
+
+0/4
+Double Linked List
+Linked List with navigation in both forward and backward directions.
+
+
+Basic DLL Operations
+Maintain prev and next pointers carefully for insert, delete, traversal; use DLL + HashMap for O(1) cache operations.
+
+0/6
+
+Merge / Sort / Reorder
+Use DLL properties (prev/next) to efficiently merge, sort, reorder, flatten, or perform pointer-based checks.
+
+0/3
+HashMap
+Key-value pair data structure for O(1) average time complexity lookups.
+
+
+Frequency Map / Counting
+Count elements to find majority, top-k frequent, or sort by frequency.
+
+0/4
+
+Prefix-Sum with Map
+Track cumulative sums; map stores first occurrence → solve subarray sum problems.
+
+0/4
+
+Sliding Window + HashMap
+Maintain counts in a moving window → expand/shrink → track longest/shortest satisfying condition.
+
+0/5
+Heap
+Priority Queue data structure for efficient retrieval of highest/lowest priority elements.
+
+
+Top-K Elements
+Use min-heap for top-k largest, max-heap for top-k smallest → maintain heap of size k.
+
+0/6
+
+Merge K Sorted
+Use min-heap to merge multiple sorted arrays/lists efficiently.
+
+0/3
+
+Heap with Sliding Window
+Maintain a heap of elements in the window → pop outdated elements → track maximum.
+
+0/3
+
+Implementation of Heap
+Design heap.
+
+0/3
+
+Huffman pattern
+Repeatedly combine the two smallest elements to minimize the total cost..
+
+0/5
+Recursion
+Solving problems by breaking them down into smaller, self-similar subproblems.
+
+
+Linear Recursion
+Solve problem by reducing to size n-1 → combine results linearly.
+
+0/4
+
+Divide & Conquer
+Break problem into independent subproblems → solve recursively → combine results.
+
+0/4
+
+Recursive String Processing
+Recursively process substrings or characters → combine results.
+
+0/4
+
+Recursive Stack / Linked List
+Handle top/head element recursively → recurse on remaining stack/list → combine/insert results.
+
+0/3
+Tree
+Hierarchical data structure with a root value and subtrees of children.
+
+
+DFS Traversals
+Standard DFS → used for max depth, path sums, subtree calculations.
+
+0/15
+
+BFS / Level-Order
+Use queue → traverse level by level → calculate sums, averages, or side views.
+
+0/5
+
+Lowest Common Ancestor
+DFS recursion or parent-pointer mapping → find common ancestor efficiently.
+
+0/3
+
+Serialization / Construction
+Preorder / level-order encode-decode → reconstruct tree or flatten.
+
+0/5
+Binary Search Tree
+Tree data structure where left child < root < right child.
+
+
+BST Operations
+Leverage BST property (left < root < right) for search, insertion, deletion, and range queries.
+
+0/8
+
+LCA & Range Queries
+Use BST property → traverse from root to find split point → LCA.
+
+0/4
+Graph
+Non-linear data structure consisting of nodes and edges.
+
+
+BFS (Unweighted Path)
+Standard BFS → track distance/levels → queue-based traversal → multi-source if needed.
+
+0/6
+
+DFS (Connectivity)
+DFS recursion or stack → track visited → identify connected components or detect cycles.
+
+0/12
+
+Topological Sort
+DFS postorder or BFS (Kahn’s algorithm) → order nodes respecting dependencies.
+
+0/7
+
+MST / Union-Find
+Use Kruskal’s / Prim’s algorithm or Union-Find → find MST, minimum cost connections, or detect cycles.
+
+0/7
+
+Dijkstra (Weighted)
+Use priority queue → relax edges → track shortest distances.
+
+0/7
+
+Bellman-Ford
+Relax all edges V-1 times → detect negative cycles.
+
+0/3
+
+Floyd-Warshall
+DP over adjacency matrix → shortest paths between all pairs of nodes.
+
+0/3
+Backtracking
+Algorithmic technique for solving problems recursively by trying to build a solution incrementally.
+
+
+Choice-Based Backtracking
+It is commonly used in problems that ask to generate all possible combinations, subsets, or permutations.
+
+0/10
+
+Constraint-Based Backtracking
+At each step, choose whether to include an element → explore all subsets/choices recursively.
+
+0/5
+
+Grid / Path Backtracking
+Move in grid recursively → explore all valid paths → backtrack after each move.
+
+0/5
+
+Decision Tree / Sequence Generation
+Generate sequences or strings recursively by making a choice at each step.
+
+0/4
+Greedy
+Algorithm paradigm that follows the problem solving heuristic of making the locally optimal choice.
+
+
+Intervals & Reach
+Sort intervals or extend reach as far as possible from current position → maximize tasks done / minimize steps.
+
+0/10
+
+Sorting / Local Choice
+Sort array or select elements → make locally optimal choice → achieve global optimum.
+
+0/8
+Dynamic Programming
+Optimization method involving breaking down problems into simpler subproblems and storing their solutions.
+
+
+1D / Linear DP
+Track optimal solution using a 1D array → sequences, sums, or counts.
+
+0/5
+
+2D / Grid DP
+Use 2D array → track states for row/column → movement or path constraints.
+
+0/8
+
+DP on Strings
+Use 2D DP → index i,j represent substrings/subsequences → solve LCS, palindrome, or edit distance.
+
+0/10
+
+DP on Intervals
+Track optimal solutions for subarrays/intervals → matrix chain, merging, or balloon burst patterns.
+
+0/6
+
+DP on Trees / DAGs
+Recursion + memoization → track states along tree paths → post-order traversal.
+
+0/6
+
+Knapsack / Subset Sum
+Track states based on weight/value → classic 0-1 / bounded / unbounded variants.
+
+0/8
+Trie
+Tree-based data structure used for efficiently storing and retrieving keys in a dataset of strings.
+
+
+Basic Trie Operations
+Build Trie → insert words → search full word or prefix efficiently → collect suggestions in lexicographic order.
+
+0/5
+
+Word Break / Segmentation
+Use Trie for fast lookup → combine with DP or backtracking for word segmentation and concatenation.
+
+0/4
+
+Bitwise Trie / XOR
+Use Trie for binary representation of numbers → efficiently find maximum/minimum XOR or subset XOR.
+
+0/3
+Bit Manipulation
+Techniques that perform operations on data at the bit level.
+
+
+Basic Bit Operations
+Use XOR / AND / OR / shift operations → detect single/missing numbers or count bits efficiently.
+
+0/9
+
+Subsets / Bitmask
+Iterate through all subsets using bits → solve combinatorial or DP counting problems.
+
+0/3
+
+Advanced XOR
+Use XOR properties → maximize/minimize XOR over array/subarray or ranges.
+
+0/4

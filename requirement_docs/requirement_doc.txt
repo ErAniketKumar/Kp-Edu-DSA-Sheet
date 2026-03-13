@@ -1,0 +1,228 @@
+Here is a consolidated **"Top 100" DSA Problems Sheet** that synthesizes the most important questions from Blind 75, Neetcode 150, and GFG 160. This list focuses on the highest "return on investment" problems that appear most frequently in job interviews .
+
+## 📋 How to Use This Sheet
+- **Pattern Focus:** Problems are grouped by pattern. Master one pattern before moving to the next .
+- **The 15-Minute Rule:** Try a problem for 15 minutes. If stuck, look at the pattern hint, then try again before looking at the full solution .
+- **Spaced Repetition:** Revisit solved problems after 1 day, 3 days, and 1 week to ensure retention .
+
+---
+
+## 📁 Top 100 DSA Problems Sheet (With Links)
+
+### 1. Arrays & Hashing (16 Problems)
+*Hint: Think Hashmaps, Prefix Sum, and Index mapping.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Two Sum | [LeetCode 1](https://leetcode.com/problems/two-sum/) | Hashmap | The quintessential hashmap problem  |
+| 2 | Contains Duplicate | [LeetCode 217](https://leetcode.com/problems/contains-duplicate/) | Hashset | Fundamental tracking of seen elements  |
+| 3 | Valid Anagram | [LeetCode 242](https://leetcode.com/problems/valid-anagram/) | Hashmap | Character frequency counting  |
+| 4 | Group Anagrams | [LeetCode 49](https://leetcode.com/problems/group-anagrams/) | Hashmap (Canonical Form) | Grouping using sorted strings as keys  |
+| 5 | Top K Frequent Elements | [LeetCode 347](https://leetcode.com/problems/top-k-frequent-elements/) | Hashmap + Bucket Sort/Heap | Frequency map followed by selection  |
+| 6 | Product of Array Except Self | [LeetCode 238](https://leetcode.com/problems/product-of-array-except-self/) | Prefix/Suffix Products | O(n) time with no division  |
+| 7 | Valid Sudoku | [LeetCode 36](https://leetcode.com/problems/valid-sudoku/) | Hashset for Rows/Cols/Boxes | Tracking constraints in 3 dimensions  |
+| 8 | Longest Consecutive Sequence | [LeetCode 128](https://leetcode.com/problems/longest-consecutive-sequence/) | Hashset for Lookups | O(n) solution using set starts  |
+| 9 | Maximum Subarray | [LeetCode 53](https://leetcode.com/problems/maximum-subarray/) | Kadane's Algorithm | Classic DP on arrays  |
+| 10 | Maximum Product Subarray | [LeetCode 152](https://leetcode.com/problems/maximum-product-subarray/) | Tracking Min/Max | Handling negatives in subarrays  |
+| 11 | Find Minimum in Rotated Sorted Array | [LeetCode 153](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Binary Search | Finding pivot in rotated array  |
+| 12 | Search in Rotated Sorted Array | [LeetCode 33](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Modified Binary Search | FAANG favorite  |
+| 13 | 3Sum | [LeetCode 15](https://leetcode.com/problems/3sum/) | Two Pointers | Avoiding duplicates in triplet search  |
+| 14 | Container With Most Water | [LeetCode 11](https://leetcode.com/problems/container-with-most-water/) | Two Pointers | Greedy two-pointer optimization  |
+| 15 | First Missing Positive | [LeetCode 41](https://leetcode.com/problems/first-missing-positive/) | Index as Hashmap | O(1) space hard problem  |
+| 16 | Next Permutation | [LeetCode 31](https://leetcode.com/problems/next-permutation/) | Two Pointers | Lexicographic ordering logic  |
+
+### 2. Two Pointers (5 Problems)
+*Hint: Opposite ends or slow/fast movement.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 17 | Valid Palindrome | [LeetCode 125](https://leetcode.com/problems/valid-palindrome/) | Opposite Ends | String cleansing and comparison  |
+| 18 | Two Sum II (Sorted) | [LeetCode 167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Opposite Ends | Classic sorted array optimization  |
+| 19 | 3Sum | [LeetCode 15](https://leetcode.com/problems/3sum/) | Fixed + Two Pointers | Already listed above, but key for two pointers |
+| 20 | Container With Most Water | [LeetCode 11](https://leetcode.com/problems/container-with-most-water/) | Shrinking Window | Already listed above |
+| 21 | Trapping Rain Water | [LeetCode 42](https://leetcode.com/problems/trapping-rain-water/) | Two Pointers / Stack | FAANG favorite; tests multiple concepts  |
+
+### 3. Sliding Window (5 Problems)
+*Hint: Expand right, shrink left when condition breaks.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 22 | Longest Substring Without Repeating Characters | [LeetCode 3](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Variable Window | Top 5 interview problem  |
+| 23 | Longest Repeating Character Replacement | [LeetCode 424](https://leetcode.com/problems/longest-repeating-character-replacement/) | Variable Window | Tracking max frequency in window  |
+| 24 | Minimum Window Substring | [LeetCode 76](https://leetcode.com/problems/minimum-window-substring/) | Variable Window | Ultimate test of sliding window  |
+| 25 | Sliding Window Maximum | [LeetCode 239](https://leetcode.com/problems/sliding-window-maximum/) | Deque | Maintaining max in O(1) per step  |
+| 26 | Permutation in String | [LeetCode 567](https://leetcode.com/problems/permutation-in-string/) | Fixed Window | Anagram detection in a window |
+
+### 4. Stack (5 Problems)
+*Hint: LIFO for parsing or monotonic properties.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 27 | Valid Parentheses | [LeetCode 20](https://leetcode.com/problems/valid-parentheses/) | Stack | Classic stack application  |
+| 28 | Daily Temperatures | [LeetCode 739](https://leetcode.com/problems/daily-temperatures/) | Monotonic Stack | Next greater element pattern  |
+| 29 | Largest Rectangle in Histogram | [LeetCode 84](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Monotonic Stack | Quintessential hard stack problem  |
+| 30 | Min Stack | [LeetCode 155](https://leetcode.com/problems/min-stack/) | Auxiliary Stack | Design problem with constant time getMin |
+| 31 | Evaluate Reverse Polish Notation | [LeetCode 150](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Stack | Postfix expression evaluation |
+
+### 5. Binary Search (5 Problems)
+*Hint: Search space is often the range of possible answers.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 32 | Binary Search | [LeetCode 704](https://leetcode.com/problems/binary-search/) | Basic Binary Search | Foundation |
+| 33 | Search in Rotated Sorted Array | [LeetCode 33](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Modified Search | Already listed above |
+| 34 | Find First and Last Position of Element in Sorted Array | [LeetCode 34](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Lower/Upper Bound | Binary search boundaries  |
+| 35 | Median of Two Sorted Arrays | [LeetCode 4](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Partitioning | The "ultimate" binary search problem  |
+| 36 | Koko Eating Bananas | [LeetCode 875](https://leetcode.com/problems/koko-eating-bananas/) | Search on Answer | "Binary search on answer" pattern  |
+
+### 6. Linked List (8 Problems)
+*Hint: Pointer manipulation. Draw it out!*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 37 | Reverse Linked List | [LeetCode 206](https://leetcode.com/problems/reverse-linked-list/) | Iterative/Recursive | Most fundamental LL operation  |
+| 38 | Linked List Cycle | [LeetCode 141](https://leetcode.com/problems/linked-list-cycle/) | Fast & Slow Pointers | Floyd's algorithm  |
+| 39 | Merge Two Sorted Lists | [LeetCode 21](https://leetcode.com/problems/merge-two-sorted-lists/) | Dummy Node | Building lists in order  |
+| 40 | Merge K Sorted Lists | [LeetCode 23](https://leetcode.com/problems/merge-k-sorted-lists/) | Divide & Conquer / Heap | Tests multiple data structures  |
+| 41 | Remove Nth Node From End | [LeetCode 19](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Fast-Slow Gap | One-pass solution  |
+| 42 | Reorder List | [LeetCode 143](https://leetcode.com/problems/reorder-list/) | Find Mid + Reverse + Merge | Combination of techniques  |
+| 43 | LRU Cache | [LeetCode 146](https://leetcode.com/problems/lru-cache/) | Hashmap + Doubly Linked List | System design classic  |
+| 44 | Copy List with Random Pointer | [LeetCode 138](https://leetcode.com/problems/copy-list-with-random-pointer/) | Interweaving Nodes | O(1) space deep copy  |
+
+### 7. Trees (12 Problems)
+*Hint: Recursion is non-negotiable. Practice BFS/DFS.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 45 | Maximum Depth of Binary Tree | [LeetCode 104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | DFS / Recursion | Basic recursion  |
+| 46 | Same Tree | [LeetCode 100](https://leetcode.com/problems/same-tree/) | DFS | Simultaneous traversal  |
+| 47 | Invert Binary Tree | [LeetCode 226](https://leetcode.com/problems/invert-binary-tree/) | DFS | Google famous problem  |
+| 48 | Binary Tree Level Order Traversal | [LeetCode 102](https://leetcode.com/problems/binary-tree-level-order-traversal/) | BFS | Foundation of BFS on trees  |
+| 49 | Subtree of Another Tree | [LeetCode 572](https://leetcode.com/problems/subtree-of-another-tree/) | DFS + Serialization | Checks understanding of recursion |
+| 50 | Validate Binary Search Tree | [LeetCode 98](https://leetcode.com/problems/validate-binary-search-tree/) | In-order / Min-Max Range | BST property validation  |
+| 51 | Lowest Common Ancestor of BST | [LeetCode 235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | BST Property | Using BST structure  |
+| 52 | Kth Smallest Element in a BST | [LeetCode 230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | In-order Traversal | Iterative traversal |
+| 53 | Construct Binary Tree from Preorder and Inorder | [LeetCode 105](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Recursion | Partitioning arrays  |
+| 54 | Binary Tree Maximum Path Sum | [LeetCode 124](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Post-order DFS | Hard problem; tricky negative handling  |
+| 55 | Serialize and Deserialize Binary Tree | [LeetCode 297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | BFS/DFS | System design of data format  |
+| 56 | Implement Trie (Prefix Tree) | [LeetCode 208](https://leetcode.com/problems/implement-trie-prefix-tree/) | Trie Nodes | Fundamental implementation  |
+
+### 8. Heaps / Priority Queues (5 Problems)
+*Hint: Used for "Top K" or "K Smallest/Largest" problems.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 57 | Top K Frequent Elements | [LeetCode 347](https://leetcode.com/problems/top-k-frequent-elements/) | Heap / Bucket Sort | Already listed above |
+| 58 | K Closest Points to Origin | [LeetCode 973](https://leetcode.com/problems/k-closest-points-to-origin/) | Max-Heap | Heap for distance calculation  |
+| 59 | Merge K Sorted Lists | [LeetCode 23](https://leetcode.com/problems/merge-k-sorted-lists/) | Min-Heap | Already listed above |
+| 60 | Find Median from Data Stream | [LeetCode 295](https://leetcode.com/problems/find-median-from-data-stream/) | Two Heaps | Maintaining balance between heaps  |
+| 61 | Task Scheduler | [LeetCode 621](https://leetcode.com/problems/task-scheduler/) | Max-Heap + Queue | CPU scheduling simulation |
+
+### 9. Graphs (12 Problems)
+*Hint: Master BFS, DFS, and Topological Sort.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 62 | Number of Islands | [LeetCode 200](https://leetcode.com/problems/number-of-islands/) | Grid DFS | Classic connected components  |
+| 63 | Clone Graph | [LeetCode 133](https://leetcode.com/problems/clone-graph/) | DFS + HashMap | Deep copy of graph  |
+| 64 | Max Area of Island | [LeetCode 695](https://leetcode.com/problems/max-area-of-island/) | DFS | Extension of Number of Islands |
+| 65 | Pacific Atlantic Water Flow | [LeetCode 417](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Reverse DFS | Multi-source traversal  |
+| 66 | Course Schedule | [LeetCode 207](https://leetcode.com/problems/course-schedule/) | Topological Sort (Kahn's/DFS) | Cycle detection in DAG  |
+| 67 | Course Schedule II | [LeetCode 210](https://leetcode.com/problems/course-schedule-ii/) | Topological Sort | Order of execution  |
+| 68 | Graph Valid Tree | [LeetCode 261](https://leetcode.com/problems/graph-valid-tree/) | Union-Find / DFS | Tree property checks  |
+| 69 | Number of Connected Components | [LeetCode 323](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | Union-Find / DFS | Component counting  |
+| 70 | Rotting Oranges | [LeetCode 994](https://leetcode.com/problems/rotting-oranges/) | Multi-source BFS | Time-based spread  |
+| 71 | Word Ladder | [LeetCode 127](https://leetcode.com/problems/word-ladder/) | BFS | Shortest path in word graph  |
+| 72 | Alien Dictionary | [LeetCode 269](https://leetcode.com/problems/alien-dictionary/) | Topological Sort | Graph from character comparisons  |
+| 73 | Critical Connections in a Network | [LeetCode 1192](https://leetcode.com/problems/critical-connections-in-a-network/) | Tarjan's Algorithm | Finding bridges  |
+
+### 10. Dynamic Programming (12 Problems)
+*Hint: Identify subproblems and recurrence relations.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 74 | Climbing Stairs | [LeetCode 70](https://leetcode.com/problems/climbing-stairs/) | 1D DP | Introduction to DP  |
+| 75 | House Robber | [LeetCode 198](https://leetcode.com/problems/house-robber/) | 1D DP | Decision at each step  |
+| 76 | Coin Change | [LeetCode 322](https://leetcode.com/problems/coin-change/) | Unbounded Knapsack | Minimum coins for amount  |
+| 77 | Longest Increasing Subsequence | [LeetCode 300](https://leetcode.com/problems/longest-increasing-subsequence/) | Patience Sorting / DP | O(n log n) optimization  |
+| 78 | Longest Common Subsequence | [LeetCode 1143](https://leetcode.com/problems/longest-common-subsequence/) | 2D DP | Foundation for string DP  |
+| 79 | Word Break | [LeetCode 139](https://leetcode.com/problems/word-break/) | 1D DP | String segmentation  |
+| 80 | Combination Sum IV | [LeetCode 377](https://leetcode.com/problems/combination-sum-iv/) | 1D DP | Permutation of combinations |
+| 81 | Decode Ways | [LeetCode 91](https://leetcode.com/problems/decode-ways/) | 1D DP | Handling single/double digit mapping  |
+| 82 | Unique Paths | [LeetCode 62](https://leetcode.com/problems/unique-paths/) | 2D DP | Grid combinatorics  |
+| 83 | Jump Game | [LeetCode 55](https://leetcode.com/problems/jump-game/) | Greedy/DP | Reachability in array  |
+| 84 | Partition Equal Subset Sum | [LeetCode 416](https://leetcode.com/problems/partition-equal-subset-sum/) | 0/1 Knapsack | Subset sum target |
+| 85 | Edit Distance | [LeetCode 72](https://leetcode.com/problems/edit-distance/) | 2D DP | String transformation |
+
+### 11. Backtracking (6 Problems)
+*Hint: Explore all paths, then undo (prune when invalid).*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 86 | Subsets | [LeetCode 78](https://leetcode.com/problems/subsets/) | Power Set | Generate all combinations  |
+| 87 | Permutations | [LeetCode 46](https://leetcode.com/problems/permutations/) | Swap/Choose | Generate all arrangements  |
+| 88 | Combination Sum | [LeetCode 39](https://leetcode.com/problems/combination-sum/) | Unbounded Selection | Combinations with repetition  |
+| 89 | Word Search | [LeetCode 79](https://leetcode.com/problems/word-search/) | Grid DFS + Backtracking | Path finding in grid  |
+| 90 | Palindrome Partitioning | [LeetCode 131](https://leetcode.com/problems/palindrome-partitioning/) | Partitioning | Cutting strings into palindromes |
+| 91 | N-Queens | [LeetCode 51](https://leetcode.com/problems/n-queens/) | Constraint Satisfaction | Classic chessboard problem |
+
+### 12. Intervals (4 Problems)
+*Hint: Sort by start time and merge/compare.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 92 | Merge Intervals | [LeetCode 56](https://leetcode.com/problems/merge-intervals/) | Sort + Merge | Overlap merging  |
+| 93 | Insert Interval | [LeetCode 57](https://leetcode.com/problems/insert-interval/) | Linear Scan | Insert into sorted list  |
+| 94 | Non-overlapping Intervals | [LeetCode 435](https://leetcode.com/problems/non-overlapping-intervals/) | Greedy Removal | Minimizing removals  |
+| 95 | Meeting Rooms II | [LeetCode 253](https://leetcode.com/problems/meeting-rooms-ii/) | Chronological Order | Minimum rooms required  |
+
+### 13. Matrix (3 Problems)
+*Hint: Think about boundary traversal and 2D indexing.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 96 | Set Matrix Zeroes | [LeetCode 73](https://leetcode.com/problems/set-matrix-zeroes/) | In-place Marking | O(1) space approach  |
+| 97 | Spiral Matrix | [LeetCode 54](https://leetcode.com/problems/spiral-matrix/) | Boundary Traversal | Handling direction changes  |
+| 98 | Rotate Image | [LeetCode 48](https://leetcode.com/problems/rotate-image/) | Transpose + Reverse | In-place rotation  |
+
+### 14. Bit Manipulation (2 Problems)
+*Hint: XOR tricks and bit masking.*
+
+| # | Problem Name | LeetCode Link | Pattern | Why It's Asked |
+| :--- | :--- | :--- | :--- | :--- |
+| 99 | Single Number | [LeetCode 136](https://leetcode.com/problems/single-number/) | XOR | XOR cancellation  |
+| 100 | Number of 1 Bits | [LeetCode 191](https://leetcode.com/problems/number-of-1-bits/) | Bit Counting | n & (n-1) trick  |
+
+---
+
+## 🧠 Summary of Key Patterns
+
+| Pattern | Core Concept | Example Problem |
+| :--- | :--- | :--- |
+| **Arrays & Hashing** | Hashmaps for O(1) lookups | Two Sum, Group Anagrams |
+| **Two Pointers** | Opposite ends or same direction | 3Sum, Trapping Rain Water |
+| **Sliding Window** | Expand/shrink window based on condition | Longest Substring, Min Window |
+| **Stack** | LIFO for parsing or monotonic stacks | Valid Parentheses, Daily Temperatures |
+| **Binary Search** | Divide search space | Search Rotated Array, Koko Bananas |
+| **Linked Lists** | Pointer manipulation, fast/slow | Reverse List, LRU Cache |
+| **Trees** | Recursion, BFS, DFS | Level Order, Max Path Sum |
+| **Heaps** | Priority queues for Top K | Top K Frequent, Median Stream |
+| **Graphs** | BFS, DFS, Topological Sort | Number of Islands, Course Schedule |
+| **Dynamic Programming** | Subproblems, tabulation/memoization | Coin Change, LCS |
+| **Backtracking** | Explore all paths, prune invalid | Permutations, N-Queens |
+| **Intervals** | Sort by start, merge | Merge Intervals, Meeting Rooms |
+
+## 🚀 Recommended Study Path
+
+1. **Start with Arrays & Hashing** (Problems 1-16) — These are the foundation .
+2. **Move to Two Pointers & Sliding Window** (17-26) — Essential for string/array optimization.
+3. **Tackle Linked Lists & Trees** (37-56) — Build recursive thinking.
+4. **Learn Heaps & Graphs** (57-73) — Understand BFS/DFS deeply.
+5. **End with DP & Backtracking** (74-91) — These require strong fundamentals from previous patterns .
+
+Would you like me to create a weekly study schedule based on these 100 problems?
+
+
+create a html page 
+and add the all information or content
+href link 
